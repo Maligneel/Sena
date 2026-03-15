@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexRed Soluciones en Redes S.A.S. | Infraestructura · Conectividad · Tecnología</title>
+  <meta name="description" content="NexRed Soluciones en Redes S.A.S. — Empresa colombiana especializada en infraestructura tecnológica, redes de datos, cableado estructurado y centros de datos en Bogotá." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======== NAVBAR ======== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-nex">Nex</span><span class="logo-red">Red</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#objetivos">Objetivos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#caso-estudio">Caso de Estudio</a></li>
+        <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ======== HERO ======== -->
+  <section class="hero" id="inicio">
+    <canvas id="networkCanvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-in">
+      <div class="hero-badge">Bogotá, Colombia</div>
+      <h1>NexRed Soluciones en Redes S.A.S.</h1>
+      <p class="hero-slogan">Infraestructura · Conectividad · Tecnología</p>
+      <p class="hero-description">Diseñamos, implementamos y mantenemos soluciones de red e infraestructura tecnológica que impulsan la transformación digital de su empresa.</p>
+      <div class="hero-buttons">
+        <a href="#contacto" class="btn btn-primary">Contáctenos</a>
+        <a href="#servicios" class="btn btn-outline">Nuestros Servicios</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-number" data-target="150">0</span>+<span class="stat-label">Proyectos</span></div>
+        <div class="stat"><span class="stat-number" data-target="98">0</span>%<span class="stat-label">Satisfacción</span></div>
+        <div class="stat"><span class="stat-number" data-target="10">0</span>+<span class="stat-label">Años</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== NOSOTROS ======== -->
+  <section class="section" id="nosotros">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Sobre Nosotros</span>
+        <h2>Quiénes Somos</h2>
+        <p class="section-subtitle">Compromiso con la excelencia en infraestructura tecnológica desde Bogotá para toda Colombia.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card fade-in">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Misión</h3>
+          <p>Proveer soluciones integrales en infraestructura de redes y tecnología con los más altos estándares de calidad, garantizando la conectividad, seguridad y eficiencia operativa de nuestros clientes en todo el territorio colombiano.</p>
+        </div>
+        <div class="about-card fade-in">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Visión</h3>
+          <p>Ser reconocidos como la empresa líder en soluciones de infraestructura tecnológica y redes de datos en Colombia, destacándonos por nuestra innovación, confiabilidad y el impacto positivo en la transformación digital de las organizaciones.</p>
+        </div>
+      </div>
+
+      <div class="values-header fade-in">
+        <h3>Nuestros Valores Corporativos</h3>
+      </div>
+      <div class="values-grid">
+        <div class="value-card fade-in">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h4>Calidad</h4>
+          <p>Excelencia en cada proyecto y servicio que entregamos</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h4>Compromiso</h4>
+          <p>Dedicación total con nuestros clientes y su éxito</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <h4>Innovación</h4>
+          <p>Tecnologías de vanguardia para soluciones modernas</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4>Integridad</h4>
+          <p>Transparencia y ética en cada acción que realizamos</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h4>Trabajo en Equipo</h4>
+          <p>Colaboración y sinergia para resultados extraordinarios</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== OBJETIVOS ======== -->
+  <section class="section section-alt" id="objetivos">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Nuestro Propósito</span>
+        <h2>Objetivos</h2>
+        <p class="section-subtitle">Definimos metas claras para entregar valor y excelencia en cada proyecto.</p>
+      </div>
+      <div class="objectives-grid">
+        <div class="objective-card objective-main fade-in">
+          <div class="objective-badge">Objetivo General</div>
+          <h3>Consolidar a NexRed como referente nacional</h3>
+          <p>Posicionar a NexRed Soluciones en Redes S.A.S. como el aliado estratégico preferido por empresas colombianas para el diseño, implementación y mantenimiento de infraestructura de redes y tecnología, garantizando soluciones confiables, escalables y alineadas con los estándares internacionales.</p>
+          <div class="objective-decoration">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+        </div>
+        <div class="objective-card fade-in">
+          <div class="objective-number">01</div>
+          <h3>Excelencia Operativa</h3>
+          <p>Desarrollar y mantener un portafolio de servicios integral que abarque desde el cableado estructurado hasta la gestión de centros de datos, cumpliendo con normativas ANSI/TIA-568 y garantizando un nivel de disponibilidad del 99.9% en la infraestructura de nuestros clientes.</p>
+        </div>
+        <div class="objective-card fade-in">
+          <div class="objective-number">02</div>
+          <h3>Innovación Continua</h3>
+          <p>Implementar un programa permanente de capacitación y actualización tecnológica que permita a nuestro equipo dominar las tecnologías emergentes en redes, incluyendo SDN, Wi-Fi 6/7, seguridad zero-trust y virtualización de redes, para ofrecer siempre soluciones de vanguardia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== SERVICIOS ======== -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Lo Que Hacemos</span>
+        <h2>Portafolio de Servicios</h2>
+        <p class="section-subtitle">Soluciones completas en infraestructura tecnológica y redes de datos para empresas de todos los tamaños.</p>
+      </div>
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Cableado Estructurado</h3>
+            <p>Diseño e instalación profesional de cableado Cat6/Cat6A y fibra óptica bajo normas ANSI/TIA-568, garantizando infraestructura certificada y de alto rendimiento.</p>
+            <div class="service-tags">
+              <span>Cat6/Cat6A</span><span>Fibra Óptica</span><span>ANSI/TIA-568</span>
+            </div>
+          </div>
+        </div>
+        <!-- Service 2 -->
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Suministro de Equipos Activos</h3>
+            <p>Provisión de equipos de networking de marcas líderes: switches gestionables, routers empresariales, access points y sistemas UPS para protección eléctrica.</p>
+            <div class="service-tags">
+              <span>Switches</span><span>Routers</span><span>Access Points</span><span>UPS</span>
+            </div>
+          </div>
+        </div>
+        <!-- Service 3 -->
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Configuración de Redes</h3>
+            <p>Configuración avanzada de VLANs, políticas de QoS, firewalls perimetrales y sistemas de monitoreo en tiempo real para redes seguras y eficientes.</p>
+            <div class="service-tags">
+              <span>VLANs</span><span>QoS</span><span>Firewall</span><span>Monitoreo</span>
+            </div>
+          </div>
+        </div>
+        <!-- Service 4 -->
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Soporte Técnico y Mantenimiento</h3>
+            <p>Servicio de soporte presencial y remoto con tiempos de respuesta garantizados, mantenimiento preventivo y correctivo para asegurar la operación continua.</p>
+            <div class="service-tags">
+              <span>Presencial</span><span>Remoto</span><span>24/7</span>
+            </div>
+          </div>
+        </div>
+        <!-- Service 5 -->
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Consultoría TI</h3>
+            <p>Diagnóstico integral de infraestructura, diseño de arquitecturas de red optimizadas y asesoría estratégica para la toma de decisiones tecnológicas informadas.</p>
+            <div class="service-tags">
+              <span>Diagnóstico</span><span>Arquitecturas</span><span>Asesoría</span>
+            </div>
+          </div>
+        </div>
+        <!-- Service 6 -->
+        <div class="service-card fade-in">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Centros de Datos / Data Centers</h3>
+            <p>Diseño y adecuación de cuartos de telecomunicaciones, instalación de racks, sistemas de enfriamiento, canalización y organización profesional de cableado.</p>
+            <div class="service-tags">
+              <span>Telecomunicaciones</span><span>Racks</span><span>Enfriamiento</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CASO DE ESTUDIO ======== -->
+  <section class="section section-dark" id="caso-estudio">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag section-tag-light">Caso de Éxito</span>
+        <h2>Propuesta Técnica: Call Center Connect Multinacional</h2>
+        <p class="section-subtitle">Un proyecto integral de infraestructura de red para una operación de clase mundial.</p>
+      </div>
+      <div class="case-study-content fade-in">
+        <div class="case-study-info">
+          <div class="case-study-details">
+            <div class="case-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>Ubicación</strong>
+                <span>Edificio Murillo Toro, Bogotá D.C.</span>
+              </div>
+            </div>
+            <div class="case-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <div>
+                <strong>Alcance</strong>
+                <span>90 estaciones de trabajo en 2 pisos</span>
+              </div>
+            </div>
+            <div class="case-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              <div>
+                <strong>Servicios</strong>
+                <span>Diseño y montaje de red física completa</span>
+              </div>
+            </div>
+          </div>
+          <p class="case-description">Diseño integral y montaje de la infraestructura de red física para el call center Connect Multinacional en el emblemático Edificio Murillo Toro de Bogotá. El proyecto abarcó la instalación de cableado estructurado categoría 6A, configuración de racks de telecomunicaciones, distribución de puntos de red para 90 estaciones de trabajo distribuidas en dos pisos, y la puesta en marcha de los equipos activos de networking, todo bajo estricto cumplimiento de las normas ANSI/TIA-568.</p>
+          <div class="case-buttons">
+            <button class="btn btn-primary btn-glow" id="openPresentation">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Ver Presentación Ejecutiva
+            </button>
+            <a href="#" class="btn btn-outline btn-outline-light" id="downloadPresentation">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Descargar Presentación
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== MODAL PRESENTACIÓN ======== -->
+  <div class="modal-overlay" id="presentationModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Presentación Ejecutiva — Call Center Connect Multinacional</h3>
+        <button class="modal-close" id="closeModal" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body">
+        <!-- PLACEHOLDER: Reemplaza URL_DEL_ARCHIVO con la URL de tu archivo PowerPoint o PDF -->
+        <iframe 
+          src="https://drive.google.com/file/d/1vLOKUj86yXnHhdNzSBPDmTkC2v1zgE4A/view?usp=sharing" 
+          class="modal-iframe"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+        <div class="modal-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <p>Reemplaza <code>URL_DEL_ARCHIVO</code> en el código con la URL de tu archivo .pptx o .pdf para visualizarlo aquí.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======== CONTACTO ======== -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Hablemos</span>
+        <h2>Contacto</h2>
+        <p class="section-subtitle">¿Tiene un proyecto en mente? Escríbanos y reciba una asesoría personalizada sin costo.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form-wrapper fade-in">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Carlos Rodríguez" required />
+            </div>
+            <div class="form-group">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" placeholder="Ej: juan@empresa.com" required />
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntenos sobre su proyecto o necesidad..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Enviar Mensaje
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+        <div class="contact-info-wrapper fade-in">
+          <div class="contact-info-card">
+            <h3>Información de Contacto</h3>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Dirección</strong>
+                <p>Cra. 15 # 85-32, Of. 401<br/>Bogotá D.C., Colombia</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>Correo Electrónico</strong>
+                <p><a href="mailto:contacto@nexred.com.co">contacto@nexred.com.co</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Teléfono</strong>
+                <p><a href="tel:+576013204800">+57 (601) 320-4800</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="map-container fade-in">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.528!2d-74.0527!3d4.6697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a5a0f1c7b3d%3A0x123456789!2sCra.+15+%2385-32%2C+Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1700000000000"
+              width="100%" height="250" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo footer-logo">
+            <span class="logo-nex">Nex</span><span class="logo-red">Red</span>
+          </a>
+          <p>Soluciones integrales en infraestructura tecnológica y redes de datos para la transformación digital de Colombia.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#objetivos">Objetivos</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#caso-estudio">Caso de Estudio</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Cableado Estructurado</a></li>
+            <li><a href="#servicios">Equipos Activos</a></li>
+            <li><a href="#servicios">Configuración de Redes</a></li>
+            <li><a href="#servicios">Soporte Técnico</a></li>
+            <li><a href="#servicios">Consultoría TI</a></li>
+            <li><a href="#servicios">Data Centers</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NexRed Soluciones en Redes S.A.S. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
